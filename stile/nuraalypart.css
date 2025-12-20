@@ -7,6 +7,10 @@
   animation: anima 1.5s ease-out forwards;
 }
 
+.section2{
+  margin-top: -80px;
+}
+
 @keyframes anima {
   from {
     transform: translateX(-150px);
@@ -94,6 +98,8 @@
 }
 .section-3 {
   margin-left: 55px;
+  margin-top: -150px;
+
   .s-3-img {
     position: relative;
     display: flex;
