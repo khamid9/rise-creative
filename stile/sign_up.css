@@ -1,4 +1,7 @@
 
+body {
+  background-color:white;
+}
 #s {
   .s {
     display: flex;

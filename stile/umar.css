@@ -122,3 +122,136 @@
     opacity: 0.5;
   }
 }
+
+.hero6 {
+  margin-top: 80px;
+}
+
+.hero6-text {
+  text-align: center;
+
+  h6 {
+    margin-left: 670px;
+    padding: 10px 5px;
+    background: #f0e71433;
+    width: 138px;
+    height: 48px;
+    border-radius: 100px;
+  }
+  h1 {
+    margin: 15px 0;
+    font-weight: 600;
+    font-size: 44px;
+  }
+  p {
+    font-weight: 400;
+    font-size: 20px;
+    color: #555c68;
+  }
+    text-align: center;
+  animation: fadeUp 1.2s ease forwards;
+}
+
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.rewiev {
+  margin-top: 60px;
+  display: flex;
+  justify-content: space-between;
+    opacity: 0;
+  animation: fadeIn 1s ease forwards;
+}
+
+
+.r1 { animation-delay: 0.3s; }
+.r2 { animation-delay: 0.6s; }
+.r3 { animation-delay: 0.9s; }
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.rewiev img {
+  animation: float 3s ease-in-out infinite;
+}
+
+.r2 img {
+  animation-delay: 0.5s;
+}
+.r3 img {
+  animation-delay: 1s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.sec6-crug{
+    display: flex;
+    align-items: center;
+    margin-left: 30px;
+    gap: 10px;
+}
+
+.sec6-crug {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.crug, .crug1 {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ccc;
+  animation: pulse 1.5s infinite;
+}
+
+.crug1 {
+  background: #000;
+}
+
+.crug:nth-child(1) { animation-delay: 0s; }
+.crug:nth-child(2) { animation-delay: 0.3s; }
+.crug1:nth-child(3) { animation-delay: 0.6s; }
+.crug:nth-child(4) { animation-delay: 0.9s; }
+
+@keyframes pulse {
+  0% { transform: scale(1); opacity: 0.6; }
+  50% { transform: scale(1.4); opacity: 1; }
+  100% { transform: scale(1); opacity: 0.6; }
+}
+
+.crug {
+  width: 16px; 
+  height: 16px;
+  background: #d2d2d2;
+  border-radius: 50px;
+}
+
+.crug1 {
+  width: 20px;
+  height: 20px;
+  background: #101C26;
+  border-radius: 50px;
+}
