@@ -2,7 +2,7 @@
   background-color: rgba(16, 28, 38, 1);
   position: fixed;
   padding: 10px 0;
-  width: 100%; 
+  width: 100%;
   z-index: 100;
   border-radius: 0 0 15px 15px;
   .h {
@@ -72,12 +72,18 @@
       position: absolute;
       bottom: 30px;
       right: 520px;
+      animation: lolo 1.5s ease alternate;
       img {
         width: 190px;
       }
     }
+    .s1-i {
+      animation: loll 1.5s ease alternate;
+    }
+
     .s1-text {
       padding-left: 43px;
+      animation: oop 1.5s ease alternate;
       h1 {
         font-weight: 700;
         font-style: Bold;
@@ -196,8 +202,45 @@
     display: flex;
     justify-content: space-evenly;
     align-items: center;
-    .oo:hover {
-      transform: translateY(-15px);
+    .oo {
+      transition: transform 0.3s ease-in-out;
     }
+
+    .oo:hover {
+      transform: translateY(-10px);
+    }
+  }
+}
+@keyframes oop {
+  0% {
+    transform: translateX(-150px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes loll {
+  0% {
+    transform: translateX(210px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+
+@keyframes lolo {
+  0% {
+    transform: scale(1);
+    transform: translateX(210px);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+    transform: translateX(0px);
   }
 }
